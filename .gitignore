@@ -16,6 +16,5 @@ dataset/
 # Generated Models
 *.model
 
-# Ignore all files in report/ except .pdf files
+# Ignore all files in report/
 report/*
-!report/*.pdf

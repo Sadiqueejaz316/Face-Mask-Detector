@@ -1,0 +1,21 @@
+# Virtual Environments
+venv/
+env/
+.env
+env37/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Datasets
+dataset/
+
+# Generated Models
+*.model
+
+# Ignore all files in report/ except .pdf files
+report/*
+!report/*.pdf
